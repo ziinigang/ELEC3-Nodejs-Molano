@@ -1,1 +1,1 @@
-This is my sample file.
+This is my sample text file.
